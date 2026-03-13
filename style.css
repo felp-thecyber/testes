@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+ /* especificações do site e reutilizaveis */
+html {
+    font-size: 62.5%;
+}
+body {
+    background-image: url(/vecteezy_hand-painted-horizontal-landscape-illustration-of-the-city_49965031.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+/* estilização do login */
+.container-login {
+    width: 40rem;
+    background-color: transparent;
+    border: 0.2rem solid rgba(255, 255, 255, .2);
+    border-radius: 1rem;
+    color: #fff;
+    padding: 3rem 3rem;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, .2);
+    backdrop-filter: blur(3rem);
+}
+.container-login h1 {
+    font-size: 3.6rem;
+    text-align: center;
+}
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 5rem;
+    margin: 3rem 0;
+}
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 0.2rem solid rgba(255, 255, 255, .2);
+    border-radius: 4rem;
+    outline: none;
+    font-size: 1.6rem;
+    color: #fff;
+    padding: 2rem 4.5rem 2rem 2rem;
+}
+.input-box input::placeholder {
+    color: #bebcbc;
+}
+.input-box i {
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+}
+.remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    margin: -1.5rem 0 1.5rem;
+    font-size: 1.2rem;
+}
+.remember-forgot label input {
+    accent-color: #fff;
+    margin-right: 0.5rem;
+}
+.remember-forgot a {
+    text-decoration: none;
+    color: #fff;
+}
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+.botton-login {
+    width: 100%;
+    height: 50%;
+    background-color: #fff;
+    border: none;
+    border-radius: 4rem;
+    cursor: pointer;
+    font-size: 1.6rem;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, .1);
+    border: 0.2rem solid rgba(255, 255, 255, .2);
+    margin-top: 1rem;
+}
+.botton-login:hover {
+    background-image: linear-gradient(to right, #1a67b2, #b34aa7, #e2449b);
+    border: 0.2rem solid rgba(255, 255, 255, .2);
+    transition: 0.8s;
+    color: #fff;
+}
+.register-link {
+    font-size: 1.4rem;
+    text-align: center;
+    margin: 2rem 0 1.5rem;
+}
+.register-link a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}
